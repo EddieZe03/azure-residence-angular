@@ -1,5 +1,7 @@
 # Azure Residence — Property Landing Page (Portfolio Demo)
 
+Website URL: https://mtd-elysia-heights-showcase.ai.studio
+
 A modern, responsive real estate landing page built with **Angular** (Standalone Components, Signals, Reactive Forms), **RxJS**, and **Tailwind CSS**.
 
 > **Note:** For public portfolio showcase and privacy purposes, this repository uses **100% fictional sample data** (`public/data/demo-project.json`) and locally generated placeholder visuals (`public/images/`). No proprietary company endpoints, documents, or branding are included.
