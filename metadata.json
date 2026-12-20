@@ -1,0 +1,6 @@
+{
+  "name": "Azure Residence Showcase",
+  "description": "A responsive Angular property showcase landing page using fictional sample data, RxJS polling, interactive floor plans, and a centralized image lightbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

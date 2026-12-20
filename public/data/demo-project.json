@@ -1,0 +1,190 @@
+{
+  "response": "SUCCESS",
+  "content": {
+    "projectName": "Azure Residence",
+    "tenure": "Freehold",
+    "city": "Kuala Lumpur",
+    "state": "Wilayah Persekutuan",
+    "descriptionTitle": "Contemporary Courtyard Living",
+    "descriptionSubTitle": "Horizon Living Developments · Demo Showcase",
+    "descriptionOverview": "A fictional residential showcase featuring sunlit double-storey courtyard homes, lush landscaped parks, and resort-inspired clubhouse spaces crafted for calm modern living.",
+    "totalUnit": 168,
+    "imageList": [
+      "/images/hero.jpg",
+      "/images/living.jpg",
+      "/images/clubhouse.jpg"
+    ],
+    "logo": "/images/logo.svg",
+    "sitePlan": "/images/site-plan.jpg",
+    "latitude": "3.1579",
+    "longitude": "101.7116",
+    "projectDetails": [
+      {
+        "name": "24/7 Security",
+        "imageUrl": "/icons/security.svg",
+        "description": "Gated entry with perimeter monitoring and resident access."
+      },
+      {
+        "name": "Infinity Pool",
+        "imageUrl": "/icons/pool.svg",
+        "description": "Resort-style lap pool surrounded by timber lounge decks."
+      },
+      {
+        "name": "Linear Park",
+        "imageUrl": "/icons/park.svg",
+        "description": "Shaded landscaped gardens and morning walking paths."
+      },
+      {
+        "name": "Clubhouse",
+        "imageUrl": "/icons/clubhouse.svg",
+        "description": "Private lounge, multipurpose hall, and wellness studio."
+      },
+      {
+        "name": "EV Ready",
+        "imageUrl": "/icons/ev.svg",
+        "description": "Dedicated conduit provision for home EV charging."
+      }
+    ],
+    "additionalFee": [
+      {
+        "name": "Booking Fee",
+        "imageUrl": "/icons/fee.svg",
+        "description": "Sample refundable reservation fee for demonstration purposes."
+      },
+      {
+        "name": "Legal & SPA",
+        "imageUrl": "/icons/document.svg",
+        "description": "Illustrative legal documentation and stamp duty estimate."
+      },
+      {
+        "name": "Maintenance Fund",
+        "imageUrl": "/icons/security.svg",
+        "description": "Estimated monthly contribution for shared parks and security."
+      }
+    ],
+    "layouts": [
+      {
+        "name": "Type A",
+        "buildUpArea": "2,480",
+        "landArea": "1,850",
+        "layoutData": {
+          "description": {
+            "value": ["4+1 Bedrooms · 4 Bathrooms · Double-Storey Courtyard Home"]
+          },
+          "layoutSpecification": [
+            { "name": "4+1 Bedrooms", "imageUrl": "/icons/bed.svg" },
+            { "name": "4 Bathrooms", "imageUrl": "/icons/bath.svg" },
+            { "name": "2 Car Bays", "imageUrl": "/icons/car.svg" },
+            { "name": "Private Courtyard", "imageUrl": "/icons/plan.svg" }
+          ],
+          "floorPlan": {
+            "attachments": [
+              {
+                "value": "/images/floor-plan-a.jpg",
+                "fileName": "Type A Floor Plan"
+              }
+            ]
+          },
+          "document": {
+            "attachments": [
+              {
+                "value": "/docs/azure-brochure.html",
+                "fileName": "Azure Residence Sample Brochure"
+              }
+            ]
+          },
+          "gallery": {
+            "attachments": [
+              { "value": "/images/living.jpg", "fileName": "Living Room" },
+              { "value": "/images/kitchen.jpg", "fileName": "Kitchen & Dining" },
+              { "value": "/images/bedroom.jpg", "fileName": "Master Suite" },
+              { "value": "/images/clubhouse.jpg", "fileName": "Clubhouse Pool" },
+              { "value": "/images/hero.jpg", "fileName": "Residence Exterior" },
+              { "value": "/images/site-plan.jpg", "fileName": "Master Plan" }
+            ]
+          }
+        }
+      },
+      {
+        "name": "Type B",
+        "buildUpArea": "3,120",
+        "landArea": "2,640",
+        "layoutData": {
+          "description": {
+            "value": ["5 Bedrooms · 5 Bathrooms · Corner Semi-Detached Villa"]
+          },
+          "layoutSpecification": [
+            { "name": "5 Bedrooms", "imageUrl": "/icons/bed.svg" },
+            { "name": "5 Bathrooms", "imageUrl": "/icons/bath.svg" },
+            { "name": "3 Car Bays", "imageUrl": "/icons/car.svg" },
+            { "name": "Wrap-Around Terrace", "imageUrl": "/icons/plan.svg" }
+          ],
+          "floorPlan": {
+            "attachments": [
+              {
+                "value": "/images/floor-plan-b.jpg",
+                "fileName": "Type B Floor Plan"
+              }
+            ]
+          },
+          "document": {
+            "attachments": [
+              {
+                "value": "/docs/azure-brochure.html",
+                "fileName": "Azure Residence Sample Brochure"
+              }
+            ]
+          },
+          "gallery": {
+            "attachments": [
+              { "value": "/images/clubhouse.jpg", "fileName": "Pool Pavilion" },
+              { "value": "/images/bedroom.jpg", "fileName": "Master Bedroom" },
+              { "value": "/images/kitchen.jpg", "fileName": "Kitchen Island" },
+              { "value": "/images/living.jpg", "fileName": "Courtyard Living" },
+              { "value": "/images/hero.jpg", "fileName": "Evening Facade" },
+              { "value": "/images/site-plan.jpg", "fileName": "Neighborhood Plan" }
+            ]
+          }
+        }
+      }
+    ],
+    "documents": [
+      {
+        "fileType": "html",
+        "value": "Project Overview Brochure",
+        "url": "/docs/azure-brochure.html"
+      },
+      {
+        "fileType": "html",
+        "value": "Architectural Fact Sheet",
+        "url": "/docs/azure-brochure.html"
+      },
+      {
+        "fileType": "html",
+        "value": "Sample Specification Guide",
+        "url": "/docs/azure-brochure.html"
+      }
+    ],
+    "map": [
+      {
+        "fileType": "image",
+        "value": "Master Site Plan",
+        "url": "/images/site-plan.jpg"
+      }
+    ],
+    "companyInfo": {
+      "name": "Horizon Living Developments (Demo)",
+      "registrationNo": "DEMO-000001",
+      "newRegistrationNo": "202601000000",
+      "address1": "Level 12, Sample Tower",
+      "address2": "Jalan Example",
+      "city": "Kuala Lumpur",
+      "state": "Wilayah Persekutuan",
+      "country": "Malaysia",
+      "postalCode": "50088",
+      "countryCode": "60",
+      "phoneNo": "3-0000-0000",
+      "email": "hello@example.com"
+    }
+  }
+}
